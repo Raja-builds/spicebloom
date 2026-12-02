@@ -1,0 +1,163 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "name": "Butter Chicken",
+      "category": "Mains",
+      "price": 380,
+      "description": "Tender chicken in rich, velvety tomato-butter sauce with aromatic spices.",
+      "veg": false,
+      "popular": true
+    },
+    {
+      "id": 2,
+      "name": "Dal Makhani",
+      "category": "Mains",
+      "price": 290,
+      "description": "Slow-cooked black lentils simmered overnight with cream and spices.",
+      "veg": true,
+      "popular": true
+    },
+    {
+      "id": 3,
+      "name": "Paneer Tikka Masala",
+      "category": "Mains",
+      "price": 320,
+      "description": "Grilled cottage cheese cubes in a smoky, tangy masala gravy.",
+      "veg": true,
+      "popular": false
+    },
+    {
+      "id": 4,
+      "name": "Lamb Rogan Josh",
+      "category": "Mains",
+      "price": 450,
+      "description": "Kashmiri-style slow-braised lamb with whole spices and dried flowers.",
+      "veg": false,
+      "popular": true
+    },
+    {
+      "id": 5,
+      "name": "Palak Paneer",
+      "category": "Mains",
+      "price": 280,
+      "description": "Fresh spinach purée with soft paneer, garlic and mild spices.",
+      "veg": true,
+      "popular": false
+    },
+    {
+      "id": 6,
+      "name": "Garlic Naan",
+      "category": "Breads",
+      "price": 60,
+      "description": "Tandoor-baked flatbread with fresh garlic and butter.",
+      "veg": true,
+      "popular": true
+    },
+    {
+      "id": 7,
+      "name": "Laccha Paratha",
+      "category": "Breads",
+      "price": 55,
+      "description": "Layered whole wheat flatbread, crispy outside, soft inside.",
+      "veg": true,
+      "popular": false
+    },
+    {
+      "id": 8,
+      "name": "Kulcha",
+      "category": "Breads",
+      "price": 65,
+      "description": "Stuffed leavened bread with onion and coriander, baked in tandoor.",
+      "veg": true,
+      "popular": false
+    },
+    {
+      "id": 9,
+      "name": "Samosa (2 pcs)",
+      "category": "Starters",
+      "price": 90,
+      "description": "Crispy pastry filled with spiced potato and green peas.",
+      "veg": true,
+      "popular": true
+    },
+    {
+      "id": 10,
+      "name": "Seekh Kebab",
+      "category": "Starters",
+      "price": 280,
+      "description": "Minced lamb with herbs, skewered and grilled in the tandoor.",
+      "veg": false,
+      "popular": true
+    },
+    {
+      "id": 11,
+      "name": "Hara Bhara Kebab",
+      "category": "Starters",
+      "price": 200,
+      "description": "Spinach and vegetable patties with a cashew filling.",
+      "veg": true,
+      "popular": false
+    },
+    {
+      "id": 12,
+      "name": "Mango Lassi",
+      "category": "Drinks",
+      "price": 120,
+      "description": "Chilled Alphonso mango blended with thick yogurt and cardamom.",
+      "veg": true,
+      "popular": true
+    },
+    {
+      "id": 13,
+      "name": "Masala Chai",
+      "category": "Drinks",
+      "price": 60,
+      "description": "Freshly brewed spiced tea with ginger, cardamom, and milk.",
+      "veg": true,
+      "popular": true
+    },
+    {
+      "id": 14,
+      "name": "Rose Sharbat",
+      "category": "Drinks",
+      "price": 80,
+      "description": "Chilled rose water with basil seeds and a hint of lime.",
+      "veg": true,
+      "popular": false
+    },
+    {
+      "id": 15,
+      "name": "Gulab Jamun",
+      "category": "Desserts",
+      "price": 110,
+      "description": "Soft milk-solid dumplings soaked in rose-cardamom syrup.",
+      "veg": true,
+      "popular": true
+    },
+    {
+      "id": 16,
+      "name": "Kulfi Falooda",
+      "category": "Desserts",
+      "price": 150,
+      "description": "Traditional Indian ice cream with vermicelli, basil seeds and rose syrup.",
+      "veg": true,
+      "popular": true
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1780991092767,
+      "name": "Raja babu",
+      "email": "11sarcasticboy@gmail.com",
+      "phone": "+918709791676",
+      "date": "2026-07-02",
+      "time": "8:00 PM",
+      "guests": 5,
+      "message": "birthday celebration of one of my friend",
+      "status": "confirmed",
+      "createdAt": "2026-06-09T07:44:52.767Z"
+    }
+  ],
+  "messages": []
+}

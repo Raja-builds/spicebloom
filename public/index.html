@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SpiceBloom – Authentic Indian Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@300;400;500&family=Cormorant+Garamond:ital,wght@1,400;1,600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="logo">
+      <span class="logo-leaf">🌿</span>
+      <span>SpiceBloom</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reservation">Reserve</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="reserve-btn nav-cta" onclick="scrollTo('#reservation')">Book a Table</button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" onclick="closeMobile()">Home</a>
+    <a href="#menu" onclick="closeMobile()">Menu</a>
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#gallery" onclick="closeMobile()">Gallery</a>
+    <a href="#reservation" onclick="closeMobile()">Reserve</a>
+    <a href="#contact" onclick="closeMobile()">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Est. 2018 · New Delhi</p>
+    <h1 class="hero-title">Where Every Spice<br/><em>Tells a Story</em></h1>
+    <p class="hero-sub">Hand-ground masalas, clay-pot slow cooking, and recipes that have travelled generations — served fresh every day.</p>
+    <div class="hero-actions">
+      <a href="#menu" class="btn btn-primary">Explore Menu</a>
+      <a href="#reservation" class="btn btn-outline">Book a Table</a>
+    </div>
+    <div class="hero-badges">
+      <div class="badge"><span class="badge-num">12+</span><span class="badge-label">Years of Craft</span></div>
+      <div class="badge-divider"></div>
+      <div class="badge"><span class="badge-num">4.9★</span><span class="badge-label">Guest Rating</span></div>
+      <div class="badge-divider"></div>
+      <div class="badge"><span class="badge-num">80+</span><span class="badge-label">Dishes</span></div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="section" id="menu">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Our Kitchen</p>
+      <h2 class="section-title">The Menu</h2>
+      <p class="section-sub">Everything is made in-house, from the bread in our tandoor to the desserts chilled overnight.</p>
+    </div>
+    <div class="menu-filters" id="menuFilters">
+      <button class="filter-btn active" data-cat="All">All</button>
+      <button class="filter-btn" data-cat="Starters">Starters</button>
+      <button class="filter-btn" data-cat="Mains">Mains</button>
+      <button class="filter-btn" data-cat="Breads">Breads</button>
+      <button class="filter-btn" data-cat="Desserts">Desserts</button>
+      <button class="filter-btn" data-cat="Drinks">Drinks</button>
+    </div>
+    <div class="menu-grid" id="menuGrid">
+      <div class="menu-loading">Loading menu…</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+  <div class="container about-grid">
+    <div class="about-visual">
+      <div class="about-img-main">
+        <div class="about-img-placeholder">
+          <div class="about-img-icon">🍲</div>
+          <p>Clay pot cooking since 2012</p>
+        </div>
+      </div>
+      <div class="about-stat-card">
+        <span class="stat-big">30+</span>
+        <span class="stat-label">Traditional recipes preserved</span>
+      </div>
+    </div>
+    <div class="about-text">
+      <p class="section-eyebrow">Our Story</p>
+      <h2 class="section-title">Rooted in Tradition,<br/>Cooked with Love</h2>
+      <p>SpiceBloom was born from a grandmother's kitchen in Lucknow — where every dish was a ritual, not a recipe. Chef Arjun Mehta moved to Delhi carrying those memories and opened SpiceBloom with one rule: never rush flavour.</p>
+      <p>We grind our own spice blends every morning, source seasonal vegetables from local farmers in Uttarakhand, and slow-cook our dals overnight. No shortcuts. No compromises.</p>
+      <div class="about-features">
+        <div class="feature-item">
+          <span class="feature-icon">🌾</span>
+          <div>
+            <strong>Farm to Table</strong>
+            <p>Seasonal produce sourced within 200km</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">🔥</span>
+          <div>
+            <strong>Tandoor Cooking</strong>
+            <p>Traditional clay oven fired at 400°C</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">🌿</span>
+          <div>
+            <strong>Hand-Ground Masalas</strong>
+            <p>No pre-packed spices, ever</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery-section" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">At a Glance</p>
+      <h2 class="section-title">Inside SpiceBloom</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-card g-large">
+        <div class="gallery-placeholder gp1">
+          <span>🍛</span>
+          <p>Signature Thali</p>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-placeholder gp2">
+          <span>🔥</span>
+          <p>Tandoor in Action</p>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-placeholder gp3">
+          <span>🌿</span>
+          <p>Fresh Herbs Daily</p>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-placeholder gp4">
+          <span>🍮</span>
+          <p>Dessert Station</p>
+        </div>
+      </div>
+      <div class="gallery-card g-wide">
+        <div class="gallery-placeholder gp5">
+          <span>🪔</span>
+          <p>Dining Hall – Evening Light</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section class="section reservation-section" id="reservation">
+  <div class="container">
+    <div class="section-header light">
+      <p class="section-eyebrow">Come Dine With Us</p>
+      <h2 class="section-title">Reserve a Table</h2>
+      <p class="section-sub">We seat up to 60 guests. Walk-ins welcome; reservations preferred for weekends.</p>
+    </div>
+    <form class="res-form" id="resForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" name="name" placeholder="Your name" required/>
+        </div>
+        <div class="form-group">
+          <label>Email *</label>
+          <input type="email" name="email" placeholder="your@email.com" required/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" name="phone" placeholder="+91 9876543***"/>
+        </div>
+        <div class="form-group">
+          <label>Number of Guests *</label>
+          <select name="guests" required>
+            <option value="">Select guests</option>
+            <option>1</option><option>2</option><option>3</option>
+            <option>4</option><option>5</option><option>6</option>
+            <option>7</option><option>8+</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Date *</label>
+          <input type="date" name="date" required/>
+        </div>
+        <div class="form-group">
+          <label>Time *</label>
+          <select name="time" required>
+            <option value="">Select time</option>
+            <option>12:00 PM</option><option>12:30 PM</option>
+            <option>1:00 PM</option><option>1:30 PM</option>
+            <option>2:00 PM</option><option>7:00 PM</option>
+            <option>7:30 PM</option><option>8:00 PM</option>
+            <option>8:30 PM</option><option>9:00 PM</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group full">
+        <label>Special Requests</label>
+        <textarea name="message" rows="3" placeholder="Allergies, occasions, seating preferences…"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary full-btn" id="resSubmit">Confirm Reservation</button>
+      <div class="form-msg" id="resMsg"></div>
+    </form>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info">
+      <p class="section-eyebrow">Find Us</p>
+      <h2 class="section-title">Get in Touch</h2>
+      <div class="contact-detail">
+        <span class="ci-icon">📍</span>
+        <div>
+          <strong>Address</strong>
+          <p>Near Quantum University , Chhutmalpur Roorkee-dehradun road , 277654</p>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <span class="ci-icon">🕐</span>
+        <div>
+          <strong>Hours</strong>
+          <p>Mon–Sun: 12:00 PM – 10:30 PM</p>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <span class="ci-icon">📞</span>
+        <div>
+          <strong>Phone</strong>
+          <p>+91 8709791***</p>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <span class="ci-icon">✉️</span>
+        <div>
+          <strong>Email</strong>
+          <p>11sarcsticboy@gmail.com</p>
+        </div>
+      </div>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <h3>Send a Message</h3>
+      <div class="form-group">
+        <label>Name *</label>
+        <input type="text" name="name" placeholder="Your name" required/>
+      </div>
+      <div class="form-group">
+        <label>Email *</label>
+        <input type="email" name="email" placeholder="your@email.com" required/>
+      </div>
+      <div class="form-group">
+        <label>Message *</label>
+        <textarea name="message" rows="5" placeholder="How can we help?" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary full-btn">Send Message</button>
+      <div class="form-msg" id="contactMsg"></div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="logo-leaf">🌿</span>
+      <span class="footer-name">SpiceBloom</span>
+      <p>Authentic Indian Kitchen · New Delhi</p>
+    </div>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reservation">Reserve</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p class="footer-copy">© 2026 SpiceBloom. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

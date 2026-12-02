@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SpiceBloom – Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/admin.css"/>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="login-screen" id="loginScreen">
+  <div class="login-card">
+    <div class="login-logo">🌿 SpiceBloom</div>
+    <h2>Admin Panel</h2>
+    <p>Enter your password to continue</p>
+    <div class="form-group">
+      <label>Password</label>
+      <input type="password" id="loginPass" placeholder="Enter admin password"/>
+    </div>
+    <button class="btn-admin" id="loginBtn">Sign In</button>
+    <p class="login-hint">Default password: <code>spicebloom2024</code></p>
+    <div class="login-err" id="loginErr"></div>
+  </div>
+</div>
+
+<!-- DASHBOARD -->
+<div class="dashboard" id="dashboard" style="display:none">
+  <aside class="sidebar">
+    <div class="sidebar-logo">🌿 SpiceBloom</div>
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item active" data-tab="overview">
+        <span class="ni">📊</span> Overview
+      </a>
+      <a href="#" class="nav-item" data-tab="reservations">
+        <span class="ni">🪑</span> Reservations
+      </a>
+      <a href="#" class="nav-item" data-tab="menu">
+        <span class="ni">🍛</span> Menu Items
+      </a>
+      <a href="#" class="nav-item" data-tab="messages">
+        <span class="ni">✉️</span> Messages
+        <span class="badge-count" id="msgBadge" style="display:none"></span>
+      </a>
+    </nav>
+    <button class="logout-btn" id="logoutBtn">Sign Out</button>
+  </aside>
+
+  <main class="main-content">
+    <!-- OVERVIEW -->
+    <section class="tab-panel active" id="tab-overview">
+      <div class="page-header">
+        <h1>Dashboard Overview</h1>
+        <p id="overviewDate"></p>
+      </div>
+      <div class="stats-grid" id="statsGrid">
+        <div class="stat-card"><div class="stat-icon">🪑</div><div><div class="stat-val" id="s-reservations">–</div><div class="stat-lbl">Total Reservations</div></div></div>
+        <div class="stat-card"><div class="stat-icon">⏳</div><div><div class="stat-val" id="s-pending">–</div><div class="stat-lbl">Pending</div></div></div>
+        <div class="stat-card"><div class="stat-icon">✅</div><div><div class="stat-val" id="s-confirmed">–</div><div class="stat-lbl">Confirmed</div></div></div>
+        <div class="stat-card"><div class="stat-icon">✉️</div><div><div class="stat-val" id="s-messages">–</div><div class="stat-lbl">Unread Messages</div></div></div>
+      </div>
+      <div class="recent-section">
+        <h3>Recent Reservations</h3>
+        <div id="recentReservations"></div>
+      </div>
+    </section>
+
+    <!-- RESERVATIONS -->
+    <section class="tab-panel" id="tab-reservations">
+      <div class="page-header">
+        <h1>Reservations</h1>
+        <div class="header-actions">
+          <select id="resFilter">
+            <option value="all">All</option>
+            <option value="pending">Pending</option>
+            <option value="confirmed">Confirmed</option>
+            <option value="cancelled">Cancelled</option>
+          </select>
+        </div>
+      </div>
+      <div id="reservationsTable"></div>
+    </section>
+
+    <!-- MENU -->
+    <section class="tab-panel" id="tab-menu">
+      <div class="page-header">
+        <h1>Menu Items</h1>
+        <button class="btn-admin sm" id="addMenuBtn">+ Add Item</button>
+      </div>
+      <!-- Add/Edit Form -->
+      <div class="menu-form-card" id="menuFormCard" style="display:none">
+        <h3 id="menuFormTitle">Add Menu Item</h3>
+        <div class="mf-grid">
+          <div class="form-group"><label>Name *</label><input type="text" id="mf-name" placeholder="Dish name"/></div>
+          <div class="form-group"><label>Category *</label>
+            <select id="mf-cat">
+              <option>Starters</option><option>Mains</option>
+              <option>Breads</option><option>Desserts</option><option>Drinks</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Price (₹) *</label><input type="number" id="mf-price" placeholder="350"/></div>
+          <div class="form-group check-group">
+            <label><input type="checkbox" id="mf-veg"/> Vegetarian</label>
+            <label><input type="checkbox" id="mf-popular"/> Mark as Popular</label>
+          </div>
+          <div class="form-group full"><label>Description *</label><textarea id="mf-desc" rows="2" placeholder="Short description…"></textarea></div>
+        </div>
+        <div class="mf-actions">
+          <button class="btn-admin" id="mfSave">Save Item</button>
+          <button class="btn-outline-admin" id="mfCancel">Cancel</button>
+        </div>
+        <div class="form-msg" id="mfMsg"></div>
+      </div>
+      <div id="menuTable"></div>
+    </section>
+
+    <!-- MESSAGES -->
+    <section class="tab-panel" id="tab-messages">
+      <div class="page-header"><h1>Contact Messages</h1></div>
+      <div id="messagesTable"></div>
+    </section>
+  </main>
+</div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>
